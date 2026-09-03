@@ -1,0 +1,11 @@
+.env
+venv/
+chroma_db/
+uploads/
+/uploads
+/demo
+__pycache__/
+*.pyc
+teacher_voice.mp3
+*.mp3
+app_backup.py
